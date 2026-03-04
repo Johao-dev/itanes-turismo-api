@@ -24,7 +24,7 @@ public class AppModule extends AbstractModule {
 
     @Override
     protected void configure() {
-        Config config = ConfigFactory.load();
+        Config config = ConfigFactory.load().resolve();
         bind(Config.class).toInstance(config);
     }
 
